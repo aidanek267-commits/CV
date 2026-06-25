@@ -1,0 +1,105 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+  }
+  
+  body{
+  background:#e9eef5;
+  }
+  
+  .container{
+  display:flex;
+  width:900px;
+  margin:40px auto;
+  background:#fff;
+  box-shadow:0 0 20px rgba(0,0,0,0.1);
+  }
+  
+  /* Сол панель */
+  
+  .left-panel{
+  width:35%;
+  background-color:#040b18;
+  color:white;
+  padding:30px;
+  text-align:center;
+  }
+  
+  .profile-img{
+  width:120px;
+  height:120px;
+  border-radius:15px;
+  object-fit:cover;
+  margin-bottom:15px;
+  }
+  
+  .left-panel h2{
+  margin-bottom:5px;
+  font-size:20px;
+  }
+  
+  .phone{
+  font-size:14px;
+  margin-bottom:20px;
+  }
+  
+  .left-panel h3{
+  margin-top:20px;
+  margin-bottom:10px;
+  border-bottom:1px solid rgba(255,255,255,0.3);
+  padding-bottom:5px;
+  }
+  
+  .left-panel ul{
+  list-style:none;
+  }
+  
+  .left-panel ul li{
+  margin-bottom:8px;
+  }
+  
+  /* Оң панель */
+  
+  .right-panel{
+  width:65%;
+  padding:40px;
+  }
+  
+  .section{
+  margin-bottom:25px;
+  }
+  
+  .right-panel h2{
+  margin-bottom:10px;
+  color:#051330;
+  border-left:4px solid #051639;
+  padding-left:10px;
+  }
+  
+  .right-panel p{
+  line-height:1.6;
+  margin-bottom:10px;
+  }
+  
+  .right-panel ul{
+  list-style:disc inside;
+  }
+  
+  /* Кнопка */
+  
+  .btn{
+  margin-top:10px;
+  padding:10px 20px;
+  background:#051639;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  font-size:15px;
+  }
+  
+  .btn:hover{
+  background:#0a2a6b;
+  }
